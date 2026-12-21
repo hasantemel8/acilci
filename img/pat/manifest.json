@@ -1,0 +1,729 @@
+{
+ "koagulasyon_nekrozu": [
+  {
+   "file": "img/pat/koagulasyon_nekrozu_1.jpg",
+   "title": "File:Histopathology of a pheochromocytoma with coagulative necrosis, with immunostaining.jpg",
+   "lic": "CC BY 4.0",
+   "by": "Nobumasa Ohara, Yasuyuki Uemura, Naomi Mezaki, Keita Kimura, Masanori Kaneko, Hirohiko Kuwano, Katsuya Ebe, Toshio Fujita, Takeshi Komeyama, Hiroyuki Usuda, Yuto Yamazaki, Takashi Maekawa, Hironobu Sasano, Kenzo Kaneko & Kyuzi Kamoi",
+   "url": "https://commons.wikimedia.org/wiki/File:Histopathology_of_a_pheochromocytoma_with_coagulative_necrosis,_with_immunostaining.jpg",
+   "desc": "Original caption: Histopathological findings of the resected left adrenal gland (September 2009). a Gross appearance of the cut surface of the left adrenal tumor 3 cm in size showed the inferior surface to be necrotic. b−i Microscopic examination of the left adrenal tumor (b, d−f; hematoxylin and eo"
+  },
+  {
+   "file": "img/pat/koagulasyon_nekrozu_2.jpg",
+   "title": "File:Histopathology of coagulative necrosis of cardiomyocytes.jpg",
+   "lic": "CC BY 3.0",
+   "by": "Katarzyna Michaud, Cristina Basso, Giulia d’Amati, Carla Giordano, Ivana Kholová, Stephen D. Preston, Stefania Rizzo, Sara Sabatasso, Mary N. Sheppard, Aryan Vink, Allard C. van der Wal & on behalf of the Association for European Cardiovascular Pathology (AECVP)",
+   "url": "https://commons.wikimedia.org/wiki/File:Histopathology_of_coagulative_necrosis_of_cardiomyocytes.jpg",
+   "desc": "Histological features of MI without reperfusion; coagulative necrosis of cardiomyocytes, with cytoplasmic hypereosinophilia"
+  }
+ ],
+ "kazeoz_granulom": [
+  {
+   "file": "img/pat/kazeoz_granulom_1.jpg",
+   "title": "File:Renal tuberculosis (6539942987).jpg",
+   "lic": "CC BY-SA 2.0",
+   "by": "Yale Rosen from USA",
+   "url": "https://commons.wikimedia.org/wiki/File:Renal_tuberculosis_(6539942987).jpg",
+   "desc": "This image provides a good example of \"caseous necrosis\" The \"cheesy\" appearance of the necrosis is due to incomplete proteolytic digestion of the necrotic tissue and is apparent only on gross or macroscopic examination. The terms \"caseous\", \"caseating\" and \"caseation\" are often used erroneously to "
+  },
+  {
+   "file": "img/pat/kazeoz_granulom_2.jpg",
+   "title": "File:Tuberculosis - Sub-pleural primary (Ghon) focus (6596011395).jpg",
+   "lic": "CC BY-SA 2.0",
+   "by": "Yale Rosen from USA",
+   "url": "https://commons.wikimedia.org/wiki/File:Tuberculosis_-_Sub-pleural_primary_(Ghon)_focus_(6596011395).jpg",
+   "desc": "Initial (primary) infection with Mycobacterium. tuberculosis in an immunocompetent individual usually occurs in an upper region of the lung producing a sub-pleural lesion called a Ghon focus. Granulomatous involvement of peribronchial and/or hilar lymph nodes is frequent in primary tuberculosis due "
+  }
+ ],
+ "langhans_dev_hucre": [
+  {
+   "file": "img/pat/langhans_dev_hucre_1.jpg",
+   "title": "File:Langhans Giant Cell (10189844503).jpg",
+   "lic": "CC BY 2.0",
+   "by": "Ed Uthman from Houston, TX, USA",
+   "url": "https://commons.wikimedia.org/wiki/File:Langhans_Giant_Cell_(10189844503).jpg",
+   "desc": "Presiding over a noncaseating granuloma. Pathological and histological images courtesy of Ed Uthman at flickr."
+  }
+ ],
+ "amiloid_kongo": [
+  {
+   "file": "img/pat/amiloid_kongo_1.jpg",
+   "title": "File:Amyloid Liver Congo Red Bar=100um.jpg",
+   "lic": "CC BY-SA 4.0",
+   "by": "Tulemo",
+   "url": "https://commons.wikimedia.org/wiki/File:Amyloid_Liver_Congo_Red_Bar%3D100um.jpg",
+   "desc": "Photomicrograph of amyloid in a thin section of liver that has been stained with the dye Congo Red. When viewed with crossed polarizing light filters, amyloid glows with a typical orange-greenish birefringence. The photo was taken with a 20X microscope objective; the scale bar is 100 microns (0.1mm)"
+  },
+  {
+   "file": "img/pat/amiloid_kongo_2.jpg",
+   "title": "File:Gastric Amyloidosis (Congo red stain, crossed polarizers) (3595031587).jpg",
+   "lic": "CC BY 2.0",
+   "by": "Ed Uthman from Houston, TX, USA",
+   "url": "https://commons.wikimedia.org/wiki/File:Gastric_Amyloidosis_(Congo_red_stain,_crossed_polarizers)_(3595031587).jpg",
+   "desc": "Viewed between crossed polarizers (with the half-wave compensator removed), amyloid treated with Congo red shows an apple-green birefringence. Note the silvery collagen in the background. Pathological and histological images courtesy of Ed Uthman at flickr."
+  }
+ ],
+ "apoptoz": [
+  {
+   "file": "img/pat/apoptoz_1.jpg",
+   "title": "File:Apoptotic Jurkat cells.jpg",
+   "lic": "CC BY 2.5",
+   "by": "Stepanek O, Brdicka T, Angelisova P, Horvath O, Spicka J, Stockbauer P, Man P, Horejsi V",
+   "url": "https://commons.wikimedia.org/wiki/File:Apoptotic_Jurkat_cells.jpg",
+   "desc": "Apoptosis was induced in Jurkat cells by TRAIL in serum-free medium. After 72 hours, cells were incubated in 50% human serum for 1 hour. The cells were stained with Annexin-V-FITC and Hoechst 34580. The cells were analyzed by confocal microscopy. Two representative cells (including a DNA-free apopto"
+  }
+ ],
+ "steatoz": [
+  {
+   "file": "img/pat/steatoz_1.jpg",
+   "title": "File:Liver steatosis fatty change.jpg",
+   "lic": "Public domain",
+   "by": "Laboratory of Experimental Pathology, Division of Intramural Research, NIEHS (NIH)",
+   "url": "https://commons.wikimedia.org/wiki/File:Liver_steatosis_fatty_change.jpg",
+   "desc": "Histological section of a murine liver showing severe steatosis. The clear vacuoles would have contained lipid in the living cells, however the histological fixation caused it to be dissolved and hence only empty spaces remain."
+  }
+ ],
+ "mallory_denk": [
+  {
+   "file": "img/pat/mallory_denk_1.jpg",
+   "title": "File:Mallory body high mag cropped.jpg",
+   "lic": "CC BY-SA 3.0",
+   "by": "Nephron",
+   "url": "https://commons.wikimedia.org/wiki/File:Mallory_body_high_mag_cropped.jpg",
+   "desc": "High magnification micrograph of a Mallory body , as seen in steatohepatitis . Liver biopsy . H&E stain . Mallory bodies are eosinophilic cytoplasmic inclusions that are aggregates of denatured keratin filaments. They have a twisted rope-like appearance. On trichrome stain they are green/dark brown."
+  },
+  {
+   "file": "img/pat/mallory_denk_2.jpg",
+   "title": "File:Mallory body high mag cropped annotated.jpg",
+   "lic": "CC BY-SA 3.0",
+   "by": "Nephron",
+   "url": "https://commons.wikimedia.org/wiki/File:Mallory_body_high_mag_cropped_annotated.jpg",
+   "desc": "High magnification micrograph of a Mallory body , as seen in steatohepatitis . Liver biopsy . H&E stain . Mallory bodies are eosinophilic cytoplasmic inclusions that are aggregates of denatured keratin filaments. They have a twisted rope-like appearance. On trichrome stain they are green/dark brown."
+  }
+ ],
+ "siroz": [
+  {
+   "file": "img/pat/siroz_1.jpg",
+   "title": "File:Cirrhosis of the liver (trichrome stain) (5690946257).jpg",
+   "lic": "CC BY 2.0",
+   "by": "Ed Uthman from Houston, TX, USA",
+   "url": "https://commons.wikimedia.org/wiki/File:Cirrhosis_of_the_liver_(trichrome_stain)_(5690946257).jpg",
+   "desc": "Micrograph of a liver sample with trichrome stain , showing cirrhosis as a nodular texture surrounded by fibrosis (wherein collagen is stained blue). Pathological and histological images courtesy of Ed Uthman at flickr."
+  },
+  {
+   "file": "img/pat/siroz_2.jpg",
+   "title": "File:Cirrhosis of Alcoholic Liver Disease (5517625779).jpg",
+   "lic": "CC BY 2.0",
+   "by": "Ed Uthman from Houston, TX, USA",
+   "url": "https://commons.wikimedia.org/wiki/File:Cirrhosis_of_Alcoholic_Liver_Disease_(5517625779).jpg",
+   "desc": "Trichrome stain Pathological and histological images courtesy of Ed Uthman at flickr."
+  }
+ ],
+ "hcc": [
+  {
+   "file": "img/pat/hcc_1.jpg",
+   "title": "File:Histopathology of moderately differentiated hepatocellular carcinoma.jpg",
+   "lic": "CC BY 4.0",
+   "by": "Wong, Chun-Ming; Zhang, Chris Zhiyi; Liu, Lili; Cai, Muyan; Pan, Yinghua; Fu, Jia; Cao, Yun; Yun, Jingping",
+   "url": "https://commons.wikimedia.org/wiki/File:Histopathology_of_moderately_differentiated_hepatocellular_carcinoma.jpg",
+   "desc": "Histopathology of moderately differentiated hepatocellular carcinoma"
+  },
+  {
+   "file": "img/pat/hcc_2.jpg",
+   "title": "File:Histopathology of well-differentiated hepatocellular carcinoma.jpg",
+   "lic": "CC BY 4.0",
+   "by": "Wong, Chun-Ming; Zhang, Chris Zhiyi; Liu, Lili; Cai, Muyan; Pan, Yinghua; Fu, Jia; Cao, Yun; Yun, Jingping",
+   "url": "https://commons.wikimedia.org/wiki/File:Histopathology_of_well-differentiated_hepatocellular_carcinoma.jpg",
+   "desc": "Histopathology of well-differentiated hepatocellular carcinoma"
+  }
+ ],
+ "barrett": [
+  {
+   "file": "img/pat/barrett_1.jpg",
+   "title": "File:Histopathology of goblet cells (annotated) and foveolar cells in incomplete Barrett's esophagus.jpg",
+   "lic": "CC0",
+   "by": "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. Consent note : Consent from the patient or patient's relatives is regarded as redundant, because of absence of identifiable features ( List of HIPAA identifiers ) in the media and case information ( See also HIPAA case reports guidance ).",
+   "url": "https://commons.wikimedia.org/wiki/File:Histopathology_of_goblet_cells_(annotated)_and_foveolar_cells_in_incomplete_Barrett%27s_esophagus.jpg",
+   "desc": "In incomplete intestinal metaplasia (incomplete Barrett's esophagus ), there are both foveolar cells and goblet cells, the latter (indicated by arrows) usually having a slightly bluish color compared to the apical cytoplasm of foveolar cells on H&E stain. A specific sign is crescent shaped nuclei of"
+  },
+  {
+   "file": "img/pat/barrett_2.jpg",
+   "title": "File:Histopathology of goblet cells and foveolar cells in incomplete Barrett's esophagus.jpg",
+   "lic": "CC0",
+   "by": "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. Consent note : Consent from the patient or patient's relatives is regarded as redundant, because of absence of identifiable features ( List of HIPAA identifiers ) in the media and case information ( See also HIPAA case reports guidance ).",
+   "url": "https://commons.wikimedia.org/wiki/File:Histopathology_of_goblet_cells_and_foveolar_cells_in_incomplete_Barrett%27s_esophagus.jpg",
+   "desc": "In incomplete intestinal metaplasia (incomplete Barrett's esophagus ), there are both foveolar cells and goblet cells, the latter usually having a slightly bluish color compared to the apical cytoplasm of foveolar cells on H&E stain."
+  }
+ ],
+ "tasli_yuzuk": [
+  {
+   "file": "img/pat/tasli_yuzuk_1.jpg",
+   "title": "File:Signet ring cell carcinoma - high mag.jpg",
+   "lic": "CC BY-SA 3.0",
+   "by": "Nephron",
+   "url": "https://commons.wikimedia.org/wiki/File:Signet_ring_cell_carcinoma_-_high_mag.jpg",
+   "desc": "High magnification micrograph of a signet ring cell carcinoma . Stomach . H&E stain . Related images Low mag. Intermed. mag. High mag. Very high mag."
+  },
+  {
+   "file": "img/pat/tasli_yuzuk_2.jpg",
+   "title": "File:Signet ring cell carcinoma - low mag.jpg",
+   "lic": "CC BY-SA 3.0",
+   "by": "Nephron",
+   "url": "https://commons.wikimedia.org/wiki/File:Signet_ring_cell_carcinoma_-_low_mag.jpg",
+   "desc": "Low magnification micrograph of a signet ring cell carcinoma . Stomach . H&E stain . Related images Low mag. Intermed. mag. High mag. Very high mag."
+  }
+ ],
+ "h_pylori": [
+  {
+   "file": "img/pat/h_pylori_1.jpg",
+   "title": "File:Helicobacter gastritis 2.jpg",
+   "lic": "Public domain",
+   "by": "Med_Chaos",
+   "url": "https://commons.wikimedia.org/wiki/File:Helicobacter_gastritis_2.jpg",
+   "desc": "Chronic gastritis induced by helicobacter pylori infection. Acetate stained and FICE enhanced image."
+  },
+  {
+   "file": "img/pat/h_pylori_2.jpg",
+   "title": "File:Acute gastritis, Helicobacter pylori, intermed. mag.jpg",
+   "lic": "CC BY-SA 4.0",
+   "by": "CoRus13",
+   "url": "https://commons.wikimedia.org/wiki/File:Acute_gastritis,_Helicobacter_pylori,_intermed._mag.jpg",
+   "desc": "Acute gastritis, Helicobacter pylori. Stomach biopsy with features suggestive of Helicobacter gastritis: band-like superficial lymphoplasmacytic inflammation and neutrophils infiltrating the lamina propria and the foveolar and glandular epithelium. H&E stain."
+  }
+ ],
+ "colyak": [
+  {
+   "file": "img/pat/colyak_1.jpg",
+   "title": "File:Histopathology of villous atrophy in celiac disease.jpg",
+   "lic": "CC BY 4.0",
+   "by": "GeneFood",
+   "url": "https://commons.wikimedia.org/wiki/File:Histopathology_of_villous_atrophy_in_celiac_disease.jpg",
+   "desc": "Histopathology of villous atrophy in celiac disease. H&E stain"
+  },
+  {
+   "file": "img/pat/colyak_2.jpg",
+   "title": "File:Histologic examination of celiac disease.png",
+   "lic": "CC BY 4.0",
+   "by": "I Dina, C Iacobescu, C Vrabie, S Omer",
+   "url": "https://commons.wikimedia.org/wiki/File:Histologic_examination_of_celiac_disease.png",
+   "desc": "Marked villous atrophy and increased number of intraepithelial lymphocytosis, HE, 200x"
+  }
+ ],
+ "tubuler_adenom": [
+  {
+   "file": "img/pat/tubuler_adenom_1.jpg",
+   "title": "File:Tubulovillous Polyp of the Colon 1.jpg",
+   "lic": "Public domain",
+   "by": "",
+   "url": "https://commons.wikimedia.org/wiki/File:Tubulovillous_Polyp_of_the_Colon_1.jpg",
+   "desc": "Tubulovillous Polyp of the Colon This polyp was removed by segmental sigmoid colon resection from an 18-year-old man who presented with a two-year history of diarrhea. Endoscopically there was a red-hot pancolitis, which histologically showed a brisk neutrophilic cryptitis with numerous crypt absces"
+  },
+  {
+   "file": "img/pat/tubuler_adenom_2.jpg",
+   "title": "File:Tubular adenoma - colon, intermed. mag.jpg",
+   "lic": "CC BY-SA 4.0",
+   "by": "CoRus13",
+   "url": "https://commons.wikimedia.org/wiki/File:Tubular_adenoma_-_colon,_intermed._mag.jpg",
+   "desc": "Tubular adenoma of the colonic mucosa with low-grade dysplasia. H&E Stain."
+  }
+ ],
+ "kolorektal_adeno": [
+  {
+   "file": "img/pat/kolorektal_adeno_1.jpg",
+   "title": "File:Adenocarcinoma of the colon-histology.JPG",
+   "lic": "CC BY-SA 3.0",
+   "by": "Netha Hussain",
+   "url": "https://commons.wikimedia.org/wiki/File:Adenocarcinoma_of_the_colon-histology.JPG",
+   "desc": "Low power view of the slide of adenocarcinoma colon"
+  },
+  {
+   "file": "img/pat/kolorektal_adeno_2.jpg",
+   "title": "File:Paracolonic Lymph Node with Metastatic Adenocarcinoma (6796280631).jpg",
+   "lic": "CC BY 2.0",
+   "by": "Ed Uthman from Houston, TX, USA",
+   "url": "https://commons.wikimedia.org/wiki/File:Paracolonic_Lymph_Node_with_Metastatic_Adenocarcinoma_(6796280631).jpg",
+   "desc": "Paracolonic Lymph Node with Metastatic Adenocarcinoma Pathological and histological images courtesy of Ed Uthman at flickr."
+  }
+ ],
+ "kript_apsesi": [
+  {
+   "file": "img/pat/kript_apsesi_2.jpg",
+   "title": "File:Moderate chronic active ulcerative colitis, high mag.jpg",
+   "lic": "CC BY-SA 4.0",
+   "by": "CoRus13",
+   "url": "https://commons.wikimedia.org/wiki/File:Moderate_chronic_active_ulcerative_colitis,_high_mag.jpg",
+   "desc": "Moderate chronic active ulcerative colitis in a biopsy specimen with cryptitis, crypt abscess, reduced number of goblet cells and slight villiform mucosal architecture. H&E Stain."
+  }
+ ],
+ "reed_sternberg": [
+  {
+   "file": "img/pat/reed_sternberg_1.jpg",
+   "title": "File:Hodgkin lymphoma cytology large.jpg",
+   "lic": "CC BY-SA 3.0",
+   "by": "Nephron",
+   "url": "https://commons.wikimedia.org/wiki/File:Hodgkin_lymphoma_cytology_large.jpg",
+   "desc": "Micrograph of Hodgkin lymphoma , abbreviated HL . Lymph node FNA specimen . Field stain . The micrograph shows a mixture of cells common in HL: Eosinophils . Reed-Sternberg cells . Plasma cells . Histocytes . Neutrophils . Lymphocytes . Related images Small. Large."
+  },
+  {
+   "file": "img/pat/reed_sternberg_2.jpg",
+   "title": "File:Popcorn cell in nodular lymphocyte predominant Hodgkin lymphoma - very high mag cropped.jpg",
+   "lic": "CC BY-SA 3.0",
+   "by": "Nephron",
+   "url": "https://commons.wikimedia.org/wiki/File:Popcorn_cell_in_nodular_lymphocyte_predominant_Hodgkin_lymphoma_-_very_high_mag_cropped.jpg",
+   "desc": "Very high magnification micrograph of nodular lymphoctye predominant Hodgkin lymphoma , abbreviated NLPHL , with a popcorn-shaped Reed-Sternberg cell . H&E stain . Related images High mag. Very high mag. Very high mag. cropped."
+  }
+ ],
+ "burkitt": [],
+ "miyelom": [
+  {
+   "file": "img/pat/miyelom_1.jpg",
+   "title": "File:Multiple myeloma.jpg",
+   "lic": "CC BY-SA 3.0",
+   "by": "Dr. Roshan Nasimudeen",
+   "url": "https://commons.wikimedia.org/wiki/File:Multiple_myeloma.jpg",
+   "desc": "A case of Multiple myeloma and the bone marrow smear shows plasma cells with eccentric nucleus, bluish cytoplasm and a pale Golgi zone. Nuclear details cannot be appreciated at this power. As for the glass slide, naked eye examination itself shows a blue staining. This is due to the romanowsky stain"
+  }
+ ],
+ "kml": [],
+ "hipersegmente": [
+  {
+   "file": "img/pat/hipersegmente_1.jpg",
+   "title": "File:Hypersegmented neutrophil.png",
+   "lic": "Public domain",
+   "by": "Paul Weisz Carrington, M.D.",
+   "url": "https://commons.wikimedia.org/wiki/File:Hypersegmented_neutrophil.png",
+   "desc": "This is a peripheral blood smear of a patient with megaloblastic anemia . The red arrow points out a hypersegmented neutrophil . The image was found on a telepathvision site of the US VA: http://www.va.gov/telepathvisn6/megalops.GIF The home page of this collection of images is http://www.va.gov/tel"
+  },
+  {
+   "file": "img/pat/hipersegmente_2.jpg",
+   "title": "File:Hyperlobated Neutrophil (8612790151).jpg",
+   "lic": "CC BY 2.0",
+   "by": "Ed Uthman from Houston, TX, USA",
+   "url": "https://commons.wikimedia.org/wiki/File:Hyperlobated_Neutrophil_(8612790151).jpg",
+   "desc": "As seen in the peripheral blood of a patient with megaloblastic anemia. Pathological and histological images courtesy of Ed Uthman at flickr."
+  }
+ ],
+ "papiller_tiroid": [
+  {
+   "file": "img/pat/papiller_tiroid_1.jpg",
+   "title": "File:Cytopathology of papillary thyroid carcinoma.png",
+   "lic": "CC0",
+   "by": "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. Consent note : Consent from the patient or patient's relatives is regarded as redundant, because of absence of identifiable features ( List of HIPAA identifiers ) in the media and case information ( See also HIPAA case reports guidance ).",
+   "url": "https://commons.wikimedia.org/wiki/File:Cytopathology_of_papillary_thyroid_carcinoma.png",
+   "desc": "Cytopathology of papillary thyroid carcinoma, with typical features: Papillary formations, crowded, overlapping nuclei, psammoma bodies, margination of chromatin, central nuclear clearing, nuclear pseudoinclusions and nuclear grooves. Pap stain."
+  }
+ ],
+ "hashimoto": [
+  {
+   "file": "img/pat/hashimoto_1.jpg",
+   "title": "File:Hashimoto thyroiditis -- low mag.jpg",
+   "lic": "CC BY-SA 3.0",
+   "by": "Librepath",
+   "url": "https://commons.wikimedia.org/wiki/File:Hashimoto_thyroiditis_--_low_mag.jpg",
+   "desc": "Micrograph showing a thyroid gland with Hashimoto's thyroiditis . H&E stain . Related images HT - very low mag. HT - low mag. HT - intermed. mag. HT - high mag. HT - very low mag. HT - intermed. mag."
+  },
+  {
+   "file": "img/pat/hashimoto_2.jpg",
+   "title": "File:Hashimoto thyroiditis -- high mag.jpg",
+   "lic": "CC BY-SA 3.0",
+   "by": "Librepath",
+   "url": "https://commons.wikimedia.org/wiki/File:Hashimoto_thyroiditis_--_high_mag.jpg",
+   "desc": "Micrograph showing a thyroid gland with Hashimoto's thyroiditis . H&E stain . Related images HT - very low mag. HT - low mag. HT - intermed. mag. HT - high mag. HT - very low mag. HT - intermed. mag."
+  }
+ ],
+ "akc_skuamoz": [],
+ "kucuk_hucreli": [
+  {
+   "file": "img/pat/kucuk_hucreli_1.jpg",
+   "title": "File:Combined small cell lung carcinoma with extensive mucosal involvement; possible SCLC in situ Case 271 (9255562385).jpg",
+   "lic": "CC BY-SA 2.0",
+   "by": "Yale Rosen from USA",
+   "url": "https://commons.wikimedia.org/wiki/File:Combined_small_cell_lung_carcinoma_with_extensive_mucosal_involvement;_possible_SCLC_in_situ_Case_271_(9255562385).jpg",
+   "desc": "This is a surgical lobectomy specimen of small cell lung carcinoma (SCLC) combined with large cell neuroendocrine carcinoma exhibiting extensive tumor involvement of bronchial epipthelium, glands and glandular ducts. Much of the mucosal involvement is not immediately adjacent to areas of invasive SC"
+  },
+  {
+   "file": "img/pat/kucuk_hucreli_2.jpg",
+   "title": "File:Lung small cell carcinoma (1) by core needle biopsy.jpg",
+   "lic": "CC BY-SA 3.0",
+   "by": "No machine-readable author provided. KGH assumed (based on copyright claims).",
+   "url": "https://commons.wikimedia.org/wiki/File:Lung_small_cell_carcinoma_(1)_by_core_needle_biopsy.jpg",
+   "desc": "Histopathologic image of small cell carcinoma of the lung. CT-guided core needle biopsy. H & E stain."
+  }
+ ],
+ "asbest": [
+  {
+   "file": "img/pat/asbest_1.jpg",
+   "title": "File:Ferruginous body.jpg",
+   "lic": "CC BY-SA 3.0",
+   "by": "Nephron",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferruginous_body.jpg",
+   "desc": "High magnification micrograph of ferruginous bodies , also asbestos bodies , as seen in asbestosis . Lung biopsy . H&E stain . Ferrunginous bodies are rust coloured (red/brown) baton-shaped segmented rods. Anthracotic pigment (clumps of small black particles) is also seen on the micrograph (at the p"
+  },
+  {
+   "file": "img/pat/asbest_2.jpg",
+   "title": "File:Ferruginous bodies- Asbestos -BAL - Lung (52334611054).jpg",
+   "lic": "CC BY-SA 2.0",
+   "by": "Atlas of Medical Foreign Bodies",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferruginous_bodies-_Asbestos_-BAL_-_Lung_(52334611054).jpg",
+   "desc": "Ferruginous bodies in BAL (Bronchoalveolar Lavage). Dumbbell-shaped, golden yellow to black with Pap stain (bottom left), blue with Perls stain (bottom right) and golden yellow with H&E (top). Ferruginous bodies usually form around asbestos fibers but a variety of other fibers may incite the formati"
+  }
+ ],
+ "lober_pnomoni": [
+  {
+   "file": "img/pat/lober_pnomoni_1.jpg",
+   "title": "File:Lung biopsy showing lobar pneumonia 10X.jpg",
+   "lic": "CC BY-SA 4.0",
+   "by": "Department of Pathology, Calicut Medical College",
+   "url": "https://commons.wikimedia.org/wiki/File:Lung_biopsy_showing_lobar_pneumonia_10X.jpg",
+   "desc": "Lung tissue showing numerous neutrophils with minimal exudates in the alveolar space with septal wall congestion. [H&E stain 10X]"
+  },
+  {
+   "file": "img/pat/lober_pnomoni_2.jpg",
+   "title": "File:Lung biopsy showing lobar pneumonia 40X.jpg",
+   "lic": "CC BY-SA 4.0",
+   "by": "Department of Pathology, Calicut Medical College",
+   "url": "https://commons.wikimedia.org/wiki/File:Lung_biopsy_showing_lobar_pneumonia_40X.jpg",
+   "desc": "Lung tissue showing numerous neutrophils with minimal exudates in the alveolar space with septal wall congestion. [H&E stain 40X]"
+  }
+ ],
+ "berrak_rcc": [
+  {
+   "file": "img/pat/berrak_rcc_1.jpg",
+   "title": "File:Grade 2 clear cell renal cell carcinoma, original.jpg",
+   "lic": "CC0",
+   "by": "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. Consent note : Consent from the patient or patient's relatives is regarded as redundant, because of absence of identifiable features ( List of HIPAA identifiers ) in the media and case information ( See also HIPAA case reports guidance ).",
+   "url": "https://commons.wikimedia.org/wiki/File:Grade_2_clear_cell_renal_cell_carcinoma,_original.jpg",
+   "desc": "Grade 2 clear cell renal cell carcinoma, showing clearly visible and eosinophilic nucleoli at ×400 magnification."
+  },
+  {
+   "file": "img/pat/berrak_rcc_2.jpg",
+   "title": "File:Grade 2 clear cell renal cell carcinoma.jpg",
+   "lic": "CC0",
+   "by": "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. Consent note : Consent from the patient or patient's relatives is regarded as redundant, because of absence of identifiable features ( List of HIPAA identifiers ) in the media and case information ( See also HIPAA case reports guidance ).",
+   "url": "https://commons.wikimedia.org/wiki/File:Grade_2_clear_cell_renal_cell_carcinoma.jpg",
+   "desc": "Grade 2 clear cell renal cell carcinoma, showing clearly visible and eosinophilic nucleoli at ×400 magnification."
+  }
+ ],
+ "wilms": [
+  {
+   "file": "img/pat/wilms_1.jpg",
+   "title": "File:Wilms Tumor (Nephroblastoma) (4882456062).jpg",
+   "lic": "CC BY 2.0",
+   "by": "Ed Uthman from Houston, TX, USA",
+   "url": "https://commons.wikimedia.org/wiki/File:Wilms_Tumor_(Nephroblastoma)_(4882456062).jpg",
+   "desc": "Wilm's Tumor (Nephroblastoma) Pathological and histological images courtesy of Ed Uthman at flickr."
+  },
+  {
+   "file": "img/pat/wilms_2.jpg",
+   "title": "File:Wilms tumor.jpg",
+   "lic": "Public domain",
+   "by": "The Armed Forces Institute of Pathology",
+   "url": "https://commons.wikimedia.org/wiki/File:Wilms_tumor.jpg",
+   "desc": "KIDNEY-BLADDER-URINARY: NEPHROBLASTOMA Note the prominent septa subdividing the sectioned surface and the protrusion of tumor into the renal pelvis, resembling botryoid rhabdomyosarcoma."
+  }
+ ],
+ "kresentik": [
+  {
+   "file": "img/pat/kresentik_1.jpg",
+   "title": "File:Crescentic glomerulonephritis HE stain.JPEG",
+   "lic": "CC BY 2.0",
+   "by": "Arunachalam Ramaswami, Thiraviam Kandaswamy, Tholappan Rajendran, Kizhake Pisharam Jeyakrishnan, Hla Aung, Mohammaed Iqbal, Chakko K Jacob, Haji Shaukat Zinna and Gazala Kafeel.",
+   "url": "https://commons.wikimedia.org/wiki/File:Crescentic_glomerulonephritis_HE_stain.JPEG",
+   "desc": "Photomicrograph of the renal biopsy showing prominent fibrocellular crescent formation and moderate mesangial proliferation in a glomerulus. Hematoxylin and eosin stain."
+  },
+  {
+   "file": "img/pat/kresentik_2.jpg",
+   "title": "File:Crescentic glomerulonephritis PAS.JPEG",
+   "lic": "CC BY 2.0",
+   "by": "Arunachalam Ramaswami, Thiraviam Kandaswamy, Tholappan Rajendran, Kizhake Pisharam Jeyakrishnan, Hla Aung, Mohammaed Iqbal, Chakko K Jacob, Haji Shaukat Zinna and Gazala Kafeel.",
+   "url": "https://commons.wikimedia.org/wiki/File:Crescentic_glomerulonephritis_PAS.JPEG",
+   "desc": "Photomicrograph of the renal biopsy showing prominent fibrocellular crescent formation. Chronic inflammatory cellular infiltration and fibrosis is also evident in the interstitium. Periodic acid-Schiff stain."
+  }
+ ],
+ "melanom": [
+  {
+   "file": "img/pat/melanom_1.jpg",
+   "title": "File:Histopathology of Malignant melanoma.jpg",
+   "lic": "CC BY-SA 4.0",
+   "by": "Department of Pathology, Calicut Medical College",
+   "url": "https://commons.wikimedia.org/wiki/File:Histopathology_of_Malignant_melanoma.jpg",
+   "desc": "Malignant melanoma cells showing dense intracytoplasmic brownish-black melanin pigment some even obscuring the nuclear morphology. [H&E stain 40X]"
+  },
+  {
+   "file": "img/pat/melanom_2.jpg",
+   "title": "File:Malignant melanoma HMB45.jpg",
+   "lic": "CC BY-SA 3.0",
+   "by": "Jensflorian",
+   "url": "https://commons.wikimedia.org/wiki/File:Malignant_melanoma_HMB45.jpg",
+   "desc": "Immunohistochemical staining of a malignant melanoma for presence of human melanoma black amgigen (HMB45: red chromogen)."
+  }
+ ],
+ "bcc": [
+  {
+   "file": "img/pat/bcc_1.jpg",
+   "title": "File:Palisading in basal cell cancer.jpg",
+   "lic": "CC0",
+   "by": "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. Consent note : Consent from the patient or patient's relatives is regarded as redundant, because of absence of identifiable features ( List of HIPAA identifiers ) in the media and case information ( See also HIPAA case reports guidance ).",
+   "url": "https://commons.wikimedia.org/wiki/File:Palisading_in_basal_cell_cancer.jpg",
+   "desc": "Palisading in nodular basal cell cancer . H&E stain."
+  },
+  {
+   "file": "img/pat/bcc_2.jpg",
+   "title": "File:Basal cell carcinoma - high mag.jpg",
+   "lic": "CC BY-SA 3.0",
+   "by": "Nephron",
+   "url": "https://commons.wikimedia.org/wiki/File:Basal_cell_carcinoma_-_high_mag.jpg",
+   "desc": "High magnification micrograph of a basal cell carcinoma . H&E stain . Related images Intermed. mag. Intermed mag. High mag. Very high mag."
+  }
+ ],
+ "pemfigus": [],
+ "psoriasis": [],
+ "leiomiyom": [
+  {
+   "file": "img/pat/leiomiyom_1.jpg",
+   "title": "File:Epithelioid Leiomyoma, Uterus (3) (2556674506).jpg",
+   "lic": "CC BY 2.0",
+   "by": "Ed Uthman from Houston, TX, USA",
+   "url": "https://commons.wikimedia.org/wiki/File:Epithelioid_Leiomyoma,_Uterus_(3)_(2556674506).jpg",
+   "desc": "Epithelioid Leiomyoma, Uterus (3) Pathological and histological images courtesy of Ed Uthman at flickr."
+  },
+  {
+   "file": "img/pat/leiomiyom_2.jpg",
+   "title": "File:Atypical (Symplastic) Leiomyoma (4684500769).jpg",
+   "lic": "CC BY 2.0",
+   "by": "Ed Uthman from Houston, TX, USA",
+   "url": "https://commons.wikimedia.org/wiki/File:Atypical_(Symplastic)_Leiomyoma_(4684500769).jpg",
+   "desc": "Atypical (Symplastic) Leiomyoma Pathological and histological images courtesy of Ed Uthman at flickr."
+  }
+ ],
+ "teratom": [
+  {
+   "file": "img/pat/teratom_1.jpg",
+   "title": "File:Mature cystic teratoma of ovary.jpg",
+   "lic": "Public domain",
+   "by": "Photograph by Ed Uthman, MD.",
+   "url": "https://commons.wikimedia.org/wiki/File:Mature_cystic_teratoma_of_ovary.jpg",
+   "desc": "This 4-cm mature cystic teratoma of the ovary was found incidentally at the time of Caesarean section and removed. Like most ovarian teratomas (and unlike those of the testis) this one was benign, showing only mature tissues microscopically. In addition to the obvious cutaneous structures (giving ri"
+  },
+  {
+   "file": "img/pat/teratom_2.jpg",
+   "title": "File:Mature Cystic Teratoma of the Ovary (3776273154).jpg",
+   "lic": "CC BY 2.0",
+   "by": "Ed Uthman from Houston, TX, USA",
+   "url": "https://commons.wikimedia.org/wiki/File:Mature_Cystic_Teratoma_of_the_Ovary_(3776273154).jpg",
+   "desc": "Mature Cystic Teratoma of the Ovary Pathological and histological images courtesy of Ed Uthman at flickr."
+  }
+ ],
+ "mol": [
+  {
+   "file": "img/pat/mol_1.jpg",
+   "title": "File:Partial Hydatidiform Mole (7740172732).jpg",
+   "lic": "CC BY 2.0",
+   "by": "Ed Uthman from Houston, TX, USA",
+   "url": "https://commons.wikimedia.org/wiki/File:Partial_Hydatidiform_Mole_(7740172732).jpg",
+   "desc": "Partial Hydatidiform Mole Pathological and histological images courtesy of Ed Uthman at flickr."
+  },
+  {
+   "file": "img/pat/mol_2.jpg",
+   "title": "File:Complete Hydatidiform Mole (6032574442).jpg",
+   "lic": "CC BY 2.0",
+   "by": "Ed Uthman from Houston, TX, USA",
+   "url": "https://commons.wikimedia.org/wiki/File:Complete_Hydatidiform_Mole_(6032574442).jpg",
+   "desc": "Complete Hydatidiform Mole Pathological and histological images courtesy of Ed Uthman at flickr."
+  }
+ ],
+ "fibroadenom": [
+  {
+   "file": "img/pat/fibroadenom_2.jpg",
+   "title": "File:Breast fibradenoma (1).jpg",
+   "lic": "CC BY-SA 3.0",
+   "by": "No machine-readable author provided. KGH assumed (based on copyright claims).",
+   "url": "https://commons.wikimedia.org/wiki/File:Breast_fibradenoma_(1).jpg",
+   "desc": "Histopathologic image of breast fibroadenoma. Core needle biopsy. Hematoxylin & eosin stain. Other versions: Breat_fibroadenoma_(2).jpg"
+  }
+ ],
+ "duktal_ca": [
+  {
+   "file": "img/pat/duktal_ca_1.jpg",
+   "title": "File:H&E histological subtypes in male breast cancer a) invasive ductal carcinoma of no special type, b) & c) invasive lobular carcinoma, d) & e) invasive papillary carcinoma, f) invasive micropapilla.jpg",
+   "lic": "CC BY 2.0",
+   "by": "Siddhartha Deb, Nicholas Jene, kConFab investigators, and Stephen B Fox",
+   "url": "https://commons.wikimedia.org/wiki/File:H%26E_histological_subtypes_in_male_breast_cancer_a)_invasive_ductal_carcinoma_of_no_special_type,_b)_%26_c)_invasive_lobular_carcinoma,_d)_%26_e)_invasive_papillary_carcinoma,_f)_invasive_micropapilla.jpg",
+   "desc": "H&E histological subtypes in male breast cancer: a) invasive ductal carcinoma of no special type, b) & c) invasive lobular carcinoma, d) & e) invasive papillary carcinoma, f) invasive micropapillary carcinoma."
+  },
+  {
+   "file": "img/pat/duktal_ca_2.jpg",
+   "title": "File:Ductal carcinoma histology.jpg",
+   "lic": "Public domain",
+   "by": "Unknown photographer",
+   "url": "https://commons.wikimedia.org/wiki/File:Ductal_carcinoma_histology.jpg",
+   "desc": "Title Ductal Carcinoma Histology Description (a) cross-section of infiltrating ductal carcinoma of the breast with blood vessels at the periphery of tumor. Magnification x100. (b) cross-section of infiltrating ductal carcinoma of the breast with vessels at the periphery of tumor. Magnification x200."
+  }
+ ],
+ "gbm": [],
+ "meningiom": [
+  {
+   "file": "img/pat/meningiom_1.jpg",
+   "title": "File:Histopathology of meningioma.png",
+   "lic": "CC0",
+   "by": "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. Consent note : Consent from the patient or patient's relatives is regarded as redundant, because of absence of identifiable features ( List of HIPAA identifiers ) in the media and case information ( See also HIPAA case reports guidance ).",
+   "url": "https://commons.wikimedia.org/wiki/File:Histopathology_of_meningioma.png",
+   "desc": "Histopathology of a typical WHO grade 1 meningioma, H&E stain. It is of the meningothelial histologic type, which is the most common meningioma type. It shows its typical findings: - A woven architectural pattern - Psammoma bodies (spheroid calcifications) - Syncytial cells (having indistinct cell m"
+  },
+  {
+   "file": "img/pat/meningiom_2.jpg",
+   "title": "File:Histopathology of meningioma.jpg",
+   "lic": "CC0",
+   "by": "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. Consent note : Consent from the patient or patient's relatives is regarded as redundant, because of absence of identifiable features ( List of HIPAA identifiers ) in the media and case information ( See also HIPAA case reports guidance ).",
+   "url": "https://commons.wikimedia.org/wiki/File:Histopathology_of_meningioma.jpg",
+   "desc": "Histopathology of a typical WHO grade 1 meningioma, H&E stain. It is of the meningothelial histologic type, which is the most common meningioma type. It shows its typical findings: - A woven architectural pattern - Psammoma bodies (spheroid calcifications) - Syncytial cells (having indistinct cell m"
+  }
+ ],
+ "alzheimer": [],
+ "seminom": [
+  {
+   "file": "img/pat/seminom_1.jpg",
+   "title": "File:Seminoma of the Testis (with ruler) (267781611).jpg",
+   "lic": "CC BY 2.0",
+   "by": "Ed Uthman from Houston, TX, USA",
+   "url": "https://commons.wikimedia.org/wiki/File:Seminoma_of_the_Testis_(with_ruler)_(267781611).jpg",
+   "desc": "Ruler included in this image. Pathological and histological images courtesy of Ed Uthman at flickr."
+  },
+  {
+   "file": "img/pat/seminom_2.jpg",
+   "title": "File:Testis - classic seminoma0003.jpg",
+   "lic": "CC BY-SA 3.0",
+   "by": "Mattopaedia",
+   "url": "https://commons.wikimedia.org/wiki/File:Testis_-_classic_seminoma0003.jpg",
+   "desc": "Testicular seminoma with classical histologic features including a prominent lymphoid stromal infiltrate and typical cytomorphology"
+  }
+ ],
+ "prostat_adeno": [],
+ "urotelyal": [
+  {
+   "file": "img/pat/urotelyal_1.jpg",
+   "title": "File:Papillary Urothelial Neoplasm of Low Malignant Potential (PUNLMP), Urinary Bladder (4520953222).jpg",
+   "lic": "CC BY 2.0",
+   "by": "Ed Uthman from Houston, TX, USA",
+   "url": "https://commons.wikimedia.org/wiki/File:Papillary_Urothelial_Neoplasm_of_Low_Malignant_Potential_(PUNLMP),_Urinary_Bladder_(4520953222).jpg",
+   "desc": "Papillary Urothelial Neoplasm of Low Malignant Potential (PUNLMP), Urinary Bladder Pathological and histological images courtesy of Ed Uthman at flickr."
+  },
+  {
+   "file": "img/pat/urotelyal_2.jpg",
+   "title": "File:Papillary Urothelial Neoplasm of Low Malignant Potential (PUNLMP), Urinary Bladder (4520953314).jpg",
+   "lic": "CC BY 2.0",
+   "by": "Ed Uthman from Houston, TX, USA",
+   "url": "https://commons.wikimedia.org/wiki/File:Papillary_Urothelial_Neoplasm_of_Low_Malignant_Potential_(PUNLMP),_Urinary_Bladder_(4520953314).jpg",
+   "desc": "Papillary Urothelial Neoplasm of Low Malignant Potential (PUNLMP), Urinary Bladder Pathological and histological images courtesy of Ed Uthman at flickr."
+  }
+ ],
+ "ateroskleroz": [],
+ "mi": [
+  {
+   "file": "img/pat/mi_1.jpg",
+   "title": "File:Histological features of myocardial infarction with reperfusion.jpg",
+   "lic": "CC BY 3.0",
+   "by": "Katarzyna Michaud, Cristina Basso, Giulia d’Amati, Carla Giordano, Ivana Kholová, Stephen D. Preston, Stefania Rizzo, Sara Sabatasso, Mary N. Sheppard, Aryan Vink, Allard C. van der Wal & on behalf of the Association for European Cardiovascular Pathology (AECVP)",
+   "url": "https://commons.wikimedia.org/wiki/File:Histological_features_of_myocardial_infarction_with_reperfusion.jpg",
+   "desc": "Histological features of MI with reperfusion; Detail of myocardium with contraction band necrosis (a); microvascular damage and extravasation of erythrocytes (b); macroscopic image of the heart with left ventricular widespread circumferential subendocardial haemorrhage(c); embolus of guide wire coat"
+  },
+  {
+   "file": "img/pat/mi_2.jpg",
+   "title": "File:Histological features of myocardial infarction at different stages.jpg",
+   "lic": "CC BY 3.0",
+   "by": "Katarzyna Michaud, Cristina Basso, Giulia d’Amati, Carla Giordano, Ivana Kholová, Stephen D. Preston, Stefania Rizzo, Sara Sabatasso, Mary N. Sheppard, Aryan Vink, Allard C. van der Wal & on behalf of the Association for European Cardiovascular Pathology (AECVP)",
+   "url": "https://commons.wikimedia.org/wiki/File:Histological_features_of_myocardial_infarction_at_different_stages.jpg",
+   "desc": "Histological features of MI at different stages, without reperfusion; (a) myofiber waviness (b) interstitial oedema (c) hypereosinophilia and coagulative necrosis of cardiomyocytes (d) heavy granulocyte infiltration with karyorrhexis (e) macrophages and lymphocyte infiltration with early removal of "
+  }
+ ],
+ "osteosarkom": [
+  {
+   "file": "img/pat/osteosarkom_1.jpg",
+   "title": "File:Osteosarcoma.jpg",
+   "lic": "CC BY-SA 3.0",
+   "by": "Nephron",
+   "url": "https://commons.wikimedia.org/wiki/File:Osteosarcoma.jpg",
+   "desc": "Micrograph of an osteosarcoma , a malignant primary bone tumour. H&E stain . Osteosarcomas, by definition, form osteoid (the organic extracellular component of bone ) which is pink, bland/homogenous on H&E staining. Features of osteosarcoma seen in image: High density of spindle cells with malignant"
+  },
+  {
+   "file": "img/pat/osteosarkom_2.jpg",
+   "title": "File:Osteosarcoma - intermed mag.jpg",
+   "lic": "CC BY-SA 3.0",
+   "by": "Nephron",
+   "url": "https://commons.wikimedia.org/wiki/File:Osteosarcoma_-_intermed_mag.jpg",
+   "desc": "Intermediate magnification micrograph of a high-grade osteosarcoma . H&E stain . By definition, osteosarcomas form osteoid (the organic extracellular component of bone ), which is pink, bland/homogenous on H&E staining. Related images Low mag. Intermed. mag. High mag. Very high mag."
+  }
+ ],
+ "pleomorfik_adenom": [
+  {
+   "file": "img/pat/pleomorfik_adenom_1.jpg",
+   "title": "File:Pleomorphic Adenoma Salivary gland 10x.jpg",
+   "lic": "CC BY-SA 4.0",
+   "by": "Calicut Medical College",
+   "url": "https://commons.wikimedia.org/wiki/File:Pleomorphic_Adenoma_Salivary_gland_10x.jpg",
+   "desc": "Micrograph of Pleomorphic Adenoma of Salivary gland. The section shows a cellular area interspersed with islands of lighter stained bluish myxoid tissue. The cellular area is the epithelial element and is composed of cells arranged in sheets and trabeculae. The myxoid areas may resemble cartilage an"
+  },
+  {
+   "file": "img/pat/pleomorfik_adenom_2.jpg",
+   "title": "File:Pleomorphic Adenoma Salivary gland 40x.jpg",
+   "lic": "CC BY-SA 4.0",
+   "by": "Calicut Medical College",
+   "url": "https://commons.wikimedia.org/wiki/File:Pleomorphic_Adenoma_Salivary_gland_40x.jpg",
+   "desc": "Micrograph of Pleomorphic Adenoma of Salivary gland. The section shows a cellular area interspersed with islands of lighter stained bluish myxoid tissue. The cellular area is the epithelial element and is composed of cells arranged in sheets and trabeculae."
+  }
+ ],
+ "granulasyon": [
+  {
+   "file": "img/pat/granulasyon_1.jpg",
+   "title": "File:Histopathology of edematous granulation tissue, high magnification.jpg",
+   "lic": "CC0",
+   "by": "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. Consent note : Consent from the patient or patient's relatives is regarded as redundant, because of absence of identifiable features ( List of HIPAA identifiers ) in the media and case information ( See also HIPAA case reports guidance ).",
+   "url": "https://commons.wikimedia.org/wiki/File:Histopathology_of_edematous_granulation_tissue,_high_magnification.jpg",
+   "desc": "Histopathology of edematous granulation tissue after previous excision of a squamous cell carcinoma . It shows sparse connective tissue with an inflammatory infiltrate, and blood vessels (at left)."
+  },
+  {
+   "file": "img/pat/granulasyon_2.jpg",
+   "title": "File:Histopathology of edematous granulation tissue, low magnification.jpg",
+   "lic": "CC0",
+   "by": "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. Consent note : Consent from the patient or patient's relatives is regarded as redundant, because of absence of identifiable features ( List of HIPAA identifiers ) in the media and case information ( See also HIPAA case reports guidance ).",
+   "url": "https://commons.wikimedia.org/wiki/File:Histopathology_of_edematous_granulation_tissue,_low_magnification.jpg",
+   "desc": "Histopathology of edematous and ulcerated granulation tissue after previous excision of a squamous cell carcinoma . It shows sparse connective tissue with an inflammatory infiltrate, and blood vessels (at left)."
+  }
+ ],
+ "akut_apandisit": [
+  {
+   "file": "img/pat/akut_apandisit_1.jpg",
+   "title": "File:Appendicitis - low mag.jpg",
+   "lic": "CC BY-SA 3.0",
+   "by": "Nephron",
+   "url": "https://commons.wikimedia.org/wiki/File:Appendicitis_-_low_mag.jpg",
+   "desc": "Low magnification micrograph of acute appendicitis and periappendicitis. H&E stain . Acute appendicitis is characterized histologically by neutrophils in the muscularis propria . Related images Low mag. Very high mag."
+  },
+  {
+   "file": "img/pat/akut_apandisit_2.jpg",
+   "title": "File:Appendicitis - very high mag.jpg",
+   "lic": "CC BY-SA 3.0",
+   "by": "Nephron",
+   "url": "https://commons.wikimedia.org/wiki/File:Appendicitis_-_very_high_mag.jpg",
+   "desc": "Very high magnification micrograph of acute appendicitis and periappendicitis. H&E stain . Acute appendicitis is characterized histologically by neutrophils in the muscularis propria . Related images Low mag. Very high mag."
+  }
+ ],
+ "zahn": [
+  {
+   "file": "img/pat/zahn_1.jpg",
+   "title": "File:Histopathology showing lines of Zahn in a thrombus.jpg",
+   "lic": "CC BY 2.5",
+   "by": "Priscila Tobouti, Fernanda Mombrini Pigatti, M-C Martins-Mussi, Machado de Sousa",
+   "url": "https://commons.wikimedia.org/wiki/File:Histopathology_showing_lines_of_Zahn_in_a_thrombus.jpg",
+   "desc": "Histopathological aspects of a thrombus: (A) An entire thrombus; (B) A detail of the lumen, filled by laminations ( Lines of Zahn ) and deposits of platelet and fibrin; (C) Thrombus partially attached to the vessel wall (black arrow); (D) Organized thrombus showing neovascularization."
+  },
+  {
+   "file": "img/pat/zahn_2.jpg",
+   "title": "File:Thrombus histopathology.jpg",
+   "lic": "CC BY 2.5",
+   "by": "Priscila Tobouti, Fernanda Mombrini Pigatti, M-C Martins-Mussi, Machado de Sousa",
+   "url": "https://commons.wikimedia.org/wiki/File:Thrombus_histopathology.jpg",
+   "desc": "Histopathological aspects of a thrombus: (A) An entire thrombus; (B) A detail of the lumen, filled by laminations ( Lines of Zahn ) and deposits of platelet and fibrin; (C) Thrombus partially attached to the vessel wall (black arrow); (D) Organized thrombus showing neovascularization."
+  }
+ ]
+}
