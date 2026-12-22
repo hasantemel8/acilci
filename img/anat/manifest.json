@@ -1,0 +1,802 @@
+{
+ "plexus_brachialis": [
+  {
+   "file": "img/anat/plexus_brachialis_1.jpg",
+   "title": "File:Gray807.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray807.png",
+   "desc": "Brakiyal pleksus şeması: C5-T1 kökleri, trunkuslar, lateral/medial/posterior kordlar ve uç dallar"
+  },
+  {
+   "file": "img/anat/plexus_brachialis_2.jpg",
+   "title": "File:Gray808.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray808.png",
+   "desc": "Sağ brakiyal pleksus önden: klavikula çevresinde seyri ve kısa dalları"
+  }
+ ],
+ "rotator_manset": [
+  {
+   "file": "img/anat/rotator_manset_1.jpg",
+   "title": "File:Gray412.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray412.png",
+   "desc": "Skapula arka yüz kasları: supraspinatus, infraspinatus, teres minör ve majör; triceps brachii"
+  },
+  {
+   "file": "img/anat/rotator_manset_2.jpg",
+   "title": "File:Gray411.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray411.png",
+   "desc": "Göğüs ve kolun derin kasları önden: subskapularis, biceps, korakobrakialis"
+  }
+ ],
+ "aksilla": [
+  {
+   "file": "img/anat/aksilla_1.jpg",
+   "title": "File:Gray809.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray809.png",
+   "desc": "Aksiller çukurda brakiyal pleksusun infraklaviküler bölümü; median, ulnar, uzun torasik ve subskapular sinirler"
+  },
+  {
+   "file": "img/anat/aksilla_2.jpg",
+   "title": "File:Gray523.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray523.png",
+   "desc": "Aksiller arter ve dalları, brakiyal pleksusla komşuluğu"
+  }
+ ],
+ "n_radialis": [
+  {
+   "file": "img/anat/n_radialis_1.jpg",
+   "title": "File:Gray818.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray818.png",
+   "desc": "Supraskapular, aksiller ve radial sinirler arkadan; radial sinirin humerus çevresinde ve ön kolda seyri"
+  },
+  {
+   "file": "img/anat/n_radialis_2.jpg",
+   "title": "File:Gray814.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray814.png",
+   "desc": "Üst ekstremite arka yüzünde deri sinirlerinin dağılım alanları (radial, ulnar, median)"
+  }
+ ],
+ "n_ulnaris_medianus": [
+  {
+   "file": "img/anat/n_ulnaris_medianus_1.jpg",
+   "title": "File:Gray817.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray817.png",
+   "desc": "Elin derin palmar sinirleri: median ve ulnar sinirin dalları"
+  },
+  {
+   "file": "img/anat/n_ulnaris_medianus_2.jpg",
+   "title": "File:Gray812.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray812.png",
+   "desc": "Üst ekstremite ön yüzünde deri sinirlerinin dağılım alanları (median, ulnar)"
+  }
+ ],
+ "el_bilegi": [
+  {
+   "file": "img/anat/el_bilegi_1.jpg",
+   "title": "File:Gray422.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray422.png",
+   "desc": "El bileğinden enine kesit: karpal tünel, median sinir, fleksör tendonlar, ulnar arter ve sinir"
+  },
+  {
+   "file": "img/anat/el_bilegi_2.jpg",
+   "title": "File:Gray219.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray219.png",
+   "desc": "Sol el kemikleri, palmar yüz: karpal kemikler, metakarplar, falankslar ve kas yapışma yerleri"
+  }
+ ],
+ "plexus_lumbosacralis": [
+  {
+   "file": "img/anat/plexus_lumbosacralis_1.jpg",
+   "title": "File:Gray822.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray822.png",
+   "desc": "Lomber pleksus şeması: L1-L5 kökleri, femoral ve obturator sinirler"
+  },
+  {
+   "file": "img/anat/plexus_lumbosacralis_2.jpg",
+   "title": "File:Gray828.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray828.png",
+   "desc": "Sakral ve pudendal pleksus şeması: siyatik, gluteal ve pudendal sinirler"
+  }
+ ],
+ "n_ischiadicus": [
+  {
+   "file": "img/anat/n_ischiadicus_1.jpg",
+   "title": "File:Gray832.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray832.png",
+   "desc": "Alt ekstremite sinirleri arkadan: siyatik sinir, tibial ve ortak peroneal dalları"
+  },
+  {
+   "file": "img/anat/n_ischiadicus_2.jpg",
+   "title": "File:Gray1244.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray1244.png",
+   "desc": "Gluteal bölgede siyatik sinirin ve gluteal/pudendal arterlerin yüzey izdüşümü"
+  }
+ ],
+ "trigonum_femorale": [
+  {
+   "file": "img/anat/trigonum_femorale_1.jpg",
+   "title": "File:Gray549.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray549.png",
+   "desc": "Femoral üçgen: femoral sinir, arter ve ven; sartorius, adduktor longus, büyük safen ven"
+  },
+  {
+   "file": "img/anat/trigonum_femorale_2.jpg",
+   "title": "File:Gray545.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray545.png",
+   "desc": "İnguinal ligamanın arkasından geçen yapılar: iliopsoas, femoral sinir, arter ve ven"
+  }
+ ],
+ "fossa_poplitea": [
+  {
+   "file": "img/anat/fossa_poplitea_1.jpg",
+   "title": "File:Gray609.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray609.png",
+   "desc": "Popliteal çukur: tibial sinir, popliteal ven ve arter, ortak peroneal sinir, popliteal lenf düğümleri"
+  },
+  {
+   "file": "img/anat/fossa_poplitea_2.jpg",
+   "title": "File:Gray551.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray551.png",
+   "desc": "Popliteal, posterior tibial ve peroneal arterler arkadan"
+  }
+ ],
+ "diz_menisk": [
+  {
+   "file": "img/anat/diz_menisk_1.jpg",
+   "title": "File:Gray349.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray349.png",
+   "desc": "Tibia platosu üstten: medial ve lateral menisküs, ön ve arka çapraz bağların yapışma yerleri"
+  },
+  {
+   "file": "img/anat/diz_menisk_2.jpg",
+   "title": "File:Gray348.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray348.png",
+   "desc": "Sol diz arkadan: çapraz bağlar, menisküsler ve kollateral bağlar"
+  },
+  {
+   "file": "img/anat/diz_menisk_3.jpg",
+   "title": "File:Gray347.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray347.png",
+   "desc": "Sağ diz önden: menisküsler ve çapraz bağlar"
+  }
+ ],
+ "ayak_kemeri": [
+  {
+   "file": "img/anat/ayak_kemeri_1.jpg",
+   "title": "File:Gray290.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray290.png",
+   "desc": "Ayak iskeleti medialden: medial uzunlamasına kemer (kalkaneus, talus, naviküler, kuneiform, 1. metatars)"
+  },
+  {
+   "file": "img/anat/ayak_kemeri_2.jpg",
+   "title": "File:Gray358.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray358.png",
+   "desc": "Ayak tabanı bağları: uzun plantar bağ, plantar kalkaneonaviküler (spring) bağ, tibialis posterior ve peroneus longus tendonları"
+  }
+ ],
+ "boyun_ucgenleri": [
+  {
+   "file": "img/anat/boyun_ucgenleri_1.jpg",
+   "title": "File:Gray512.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray512.png",
+   "desc": "Boyun üçgenleri şeması: karotis, submandibular, suprahyoid, oksipital ve subklavyen üçgenler"
+  },
+  {
+   "file": "img/anat/boyun_ucgenleri_2.jpg",
+   "title": "File:Gray385.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray385.png",
+   "desc": "Boyun kasları yandan: sternokleidomastoid, trapezius, skalen ve infrahyoid kaslar"
+  }
+ ],
+ "larinks": [
+  {
+   "file": "img/anat/larinks_1.jpg",
+   "title": "File:Gray956.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray956.png",
+   "desc": "Laringoskopik görünüm: epiglot, vokal ve ventriküler kıvrımlar, ariepiglottik kıvrım, vallekula"
+  },
+  {
+   "file": "img/anat/larinks_2.jpg",
+   "title": "File:Gray951.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray951.png",
+   "desc": "Larinks bağları ön-yandan: hyoid, tiroid ve krikoid kıkırdak, orta krikotiroid bağ (krikotirotomi yeri)"
+  }
+ ],
+ "farinks_tonsil": [
+  {
+   "file": "img/anat/farinks_tonsil_1.jpg",
+   "title": "File:Gray1014.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray1014.png",
+   "desc": "Ağız boşluğu: palatin tonsil, palatoglossal ve palatofaringeal arkuslar, uvula"
+  },
+  {
+   "file": "img/anat/farinks_tonsil_2.jpg",
+   "title": "File:Gray1030.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray1030.png",
+   "desc": "Farinks kasları yandan: üst, orta ve alt konstriktörler, buksinatör"
+  }
+ ],
+ "parotis_fasiyal": [
+  {
+   "file": "img/anat/parotis_fasiyal_1.jpg",
+   "title": "File:Gray1024.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray1024.png",
+   "desc": "Tükürük bezleri: parotis ve kanalı, submandibular ve sublingual bezler"
+  },
+  {
+   "file": "img/anat/parotis_fasiyal_2.jpg",
+   "title": "File:Gray790.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray790.png",
+   "desc": "Yüz, saçlı deri ve boyun yan yüzü sinirleri: fasiyal sinirin yüz dalları"
+  },
+  {
+   "file": "img/anat/parotis_fasiyal_3.jpg",
+   "title": "File:Gray788.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray788.png",
+   "desc": "Fasiyal ve intermedius sinirlerin şeması: genikulat ganglion, korda timpani ve uç dallar"
+  }
+ ],
+ "kranial_sinirler": [
+  {
+   "file": "img/anat/kranial_sinirler_1.jpg",
+   "title": "File:Gray724.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray724.png",
+   "desc": "Beyin tabanı: kranial sinirlerin çıkış yerleri, optik kiazma, pons ve medulla"
+  }
+ ],
+ "beyin_sapi": [
+  {
+   "file": "img/anat/beyin_sapi_1.jpg",
+   "title": "File:Gray719.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray719.png",
+   "desc": "Beyin sapı arka-yandan: kollikuluslar, serebellar pedinküller ve kranial sinir çıkışları"
+  },
+  {
+   "file": "img/anat/beyin_sapi_2.jpg",
+   "title": "File:Gray690.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray690.png",
+   "desc": "Beyin sapında lemniskus yollarının derin diseksiyonu ve lemniskus çaprazı"
+  }
+ ],
+ "willis": [
+  {
+   "file": "img/anat/willis_1.jpg",
+   "title": "File:Gray519.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray519.png",
+   "desc": "Willis poligonu: internal karotis, anterior/orta/posterior serebral ve komünikan arterler, baziler ve vertebral arterler"
+  }
+ ],
+ "dural_sinusler": [
+  {
+   "file": "img/anat/dural_sinusler_1.jpg",
+   "title": "File:Gray568.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray568.png",
+   "desc": "Dural venöz sinüsler sagital kesitte: üst ve alt sagital sinüs, sinüs konfluensi"
+  },
+  {
+   "file": "img/anat/dural_sinusler_2.jpg",
+   "title": "File:Gray569.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray569.png",
+   "desc": "Tentoryum üstten: transvers sinüs, sinüs rektus, üst petrozal sinüs ve sinüs konfluensi"
+  }
+ ],
+ "kavernoz_sinus": [
+  {
+   "file": "img/anat/kavernoz_sinus_1.jpg",
+   "title": "File:Gray571.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray571.png",
+   "desc": "Sağ kavernöz sinüs kesiti: internal karotis, III, IV, V1, V2 ve VI. sinirler, sfenoid sinüs"
+  }
+ ],
+ "orbita": [
+  {
+   "file": "img/anat/orbita_1.jpg",
+   "title": "File:Gray889.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray889.png",
+   "desc": "Sağ orbita kasları yandan: rektus kasları, üst oblik, levator palpebra"
+  },
+  {
+   "file": "img/anat/orbita_2.jpg",
+   "title": "File:Gray890.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray890.png",
+   "desc": "Orbita tepesi önden: üst orbital fissür ve optik foramenden geçen sinirler"
+  },
+  {
+   "file": "img/anat/orbita_3.jpg",
+   "title": "File:Gray777.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray777.png",
+   "desc": "Orbita sinirleri ve siliyer ganglion yandan"
+  }
+ ],
+ "orta_kulak": [
+  {
+   "file": "img/anat/orta_kulak_1.jpg",
+   "title": "File:Gray907.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray907.png",
+   "desc": "Dış ve orta kulak önden: dış kulak yolu, timpan zar, kemikçikler, östaki tüpü"
+  },
+  {
+   "file": "img/anat/orta_kulak_2.jpg",
+   "title": "File:Gray912.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray912.png",
+   "desc": "Sağ timpan zar içten: malleus, korda timpani ve fasiyal sinir"
+  },
+  {
+   "file": "img/anat/orta_kulak_3.jpg",
+   "title": "File:Gray919.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray919.png",
+   "desc": "Kemikçik zinciri kesitte: malleus, inkus, stapes"
+  }
+ ],
+ "gorme_yolu": [
+  {
+   "file": "img/anat/gorme_yolu_1.jpg",
+   "title": "File:Gray722.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray722.png",
+   "desc": "Görme yolu şeması: retina, optik sinir, kiazma, optik trakt, lateral genikulat cisim, oksipital korteks"
+  },
+  {
+   "file": "img/anat/gorme_yolu_2.jpg",
+   "title": "File:Gray773.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray773.png",
+   "desc": "Sol optik sinir, optik kiazma ve optik traktuslar"
+  }
+ ],
+ "kapsula_interna": [
+  {
+   "file": "img/anat/kapsula_interna_1.jpg",
+   "title": "File:Gray746.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray746.png",
+   "desc": "Kapsula interna yolları şeması: talamofrontal yol, motor yol (kırmızı) ve optik radyasyon"
+  },
+  {
+   "file": "img/anat/kapsula_interna_2.jpg",
+   "title": "File:Gray742.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray742.png",
+   "desc": "Sağ hemisferin yatay kesiti: kapsula interna, kaudat, putamen, globus pallidus, talamus"
+  }
+ ],
+ "spinal_traktuslar": [
+  {
+   "file": "img/anat/spinal_traktuslar_1.jpg",
+   "title": "File:Gray672.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray672.png",
+   "desc": "Medulla spinalis enine kesiti: çıkan (mavi) ve inen (kırmızı) traktuslar"
+  },
+  {
+   "file": "img/anat/spinal_traktuslar_2.jpg",
+   "title": "File:Gray764.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray764.png",
+   "desc": "Motor yol: korteksten kapsula interna ve piramit çaprazı üzerinden ön köklere"
+  },
+  {
+   "file": "img/anat/spinal_traktuslar_3.jpg",
+   "title": "File:Gray759.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray759.png",
+   "desc": "Duyusal yol: fasikulus grasilis ve kuneatus, duyusal çapraz, medial lemniskus"
+  }
+ ],
+ "kafa_tabani": [
+  {
+   "file": "img/anat/kafa_tabani_1.jpg",
+   "title": "File:Gray193.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray193.png",
+   "desc": "Kafa tabanı içten: ön, orta ve arka kranial çukurlar ve foramenler"
+  },
+  {
+   "file": "img/anat/kafa_tabani_2.jpg",
+   "title": "File:Gray187.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray187.png",
+   "desc": "Kafa tabanı dıştan: foramenler ve kas yapışma yerleri"
+  }
+ ],
+ "koroner": [
+  {
+   "file": "img/anat/koroner_1.jpg",
+   "title": "File:Gray492.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray492.png",
+   "desc": "Kalp önden: sağ koroner arter ve sol koronerin ön inen dalı (LAD)"
+  },
+  {
+   "file": "img/anat/koroner_2.jpg",
+   "title": "File:Gray491.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray491.png",
+   "desc": "Kalbin taban ve diyafragma yüzü: koroner sinüs ve kardiyak venler"
+  }
+ ],
+ "akciger": [
+  {
+   "file": "img/anat/akciger_1.jpg",
+   "title": "File:Gray972.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray972.png",
+   "desc": "Sağ akciğer mediastinal yüz: hilus yapıları ve komşuluk izleri"
+  },
+  {
+   "file": "img/anat/akciger_2.jpg",
+   "title": "File:Gray973.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray973.png",
+   "desc": "Sol akciğer mediastinal yüz: hilus yapıları, kardiyak çentik"
+  },
+  {
+   "file": "img/anat/akciger_3.jpg",
+   "title": "File:Gray970.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray970.png",
+   "desc": "Kalp ve akciğerler önden, büyük damarlarla ilişkisi"
+  }
+ ],
+ "bacak_venleri": [
+  {
+   "file": "img/anat/bacak_venleri_1.jpg",
+   "title": "File:Gray581.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray581.png",
+   "desc": "Büyük safen ven ve dalları"
+  },
+  {
+   "file": "img/anat/bacak_venleri_2.jpg",
+   "title": "File:Gray582.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray582.png",
+   "desc": "Küçük safen ven ve sural sinir, bacak arka yüzü"
+  }
+ ],
+ "gluteal_kaslar": [
+  {
+   "file": "img/anat/gluteal_kaslar_1.jpg",
+   "title": "File:Gray434.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray434.png",
+   "desc": "Gluteal bölge ve uyluk arka yüz kasları: gluteuslar, dış rotatorlar, hamstringler"
+  },
+  {
+   "file": "img/anat/gluteal_kaslar_2.jpg",
+   "title": "File:Gray544.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray544.png",
+   "desc": "Gluteal ve uyluk arka bölge arterleri, siyatik sinirle komşuluğu"
+  }
+ ],
+ "kalp_ici": [
+  {
+   "file": "img/anat/kalp_ici_1.jpg",
+   "title": "File:Gray internal structure of heart.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray_internal_structure_of_heart.png",
+   "desc": "Kalp boşlukları kesitte: ventriküller, septum, aort kapağı, atriyoventriküler kapaklar ve papiller kaslar"
+  },
+  {
+   "file": "img/anat/kalp_ici_2.jpg",
+   "title": "File:Gray493.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray493.png",
+   "desc": "Sağ atriyum ve sağ ventrikül içi: fossa ovalis, koroner sinüs ağzı, triküspit ve pulmoner kapak"
+  }
+ ],
+ "mediasten": [
+  {
+   "file": "img/anat/mediasten_1.jpg",
+   "title": "File:Gray968.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray968.png",
+   "desc": "Toraks enine kesiti: orta ve arka mediasten; kalp, pulmoner arterler, vagus, duktus torasikus, azigos ven"
+  },
+  {
+   "file": "img/anat/mediasten_2.jpg",
+   "title": "File:Gray969.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray969.png",
+   "desc": "Orta ve arka mediasten soldan: perikard, aort, sempatik zincir"
+  }
+ ],
+ "diyafram": [
+  {
+   "file": "img/anat/diyafram_1.jpg",
+   "title": "File:Gray391.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray391.png",
+   "desc": "Diyafram alttan: santral tendon, vena kava, özofagus ve aort açıklıkları, kruslar"
+  }
+ ],
+ "truncus_coeliacus": [
+  {
+   "file": "img/anat/truncus_coeliacus_1.jpg",
+   "title": "File:Gray532.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray532.png",
+   "desc": "Çölyak trunkus ve dalları: sol gastrik, hepatik ve splenik arterler"
+  },
+  {
+   "file": "img/anat/truncus_coeliacus_2.jpg",
+   "title": "File:Gray533.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray533.png",
+   "desc": "Çölyak trunkus dalları, mide yukarı kaldırılmış: splenik arter ve pankreas komşuluğu"
+  }
+ ],
+ "mezenterik": [
+  {
+   "file": "img/anat/mezenterik_1.jpg",
+   "title": "File:Gray534.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray534.png",
+   "desc": "Üst mezenterik arter ve dalları"
+  },
+  {
+   "file": "img/anat/mezenterik_2.jpg",
+   "title": "File:Gray537.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray537.png",
+   "desc": "Alt mezenterik arter ve dalları"
+  }
+ ],
+ "portal_ven": [
+  {
+   "file": "img/anat/portal_ven_1.jpg",
+   "title": "File:Gray591.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray591.png",
+   "desc": "Portal ven ve kolları: splenik, üst ve alt mezenterik venler"
+  }
+ ],
+ "periton": [
+  {
+   "file": "img/anat/periton_1.jpg",
+   "title": "File:Gray1035.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray1035.png",
+   "desc": "Peritonun dikey dizilimi (kadın): ana boşluk kırmızı, omental bursa mavi"
+  },
+  {
+   "file": "img/anat/periton_2.jpg",
+   "title": "File:Gray1039.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray1039.png",
+   "desc": "Üst karında peritonun yatay dizilimi: omental bursa, epiploik foramen"
+  }
+ ],
+ "duodenum_pankreas": [
+  {
+   "file": "img/anat/duodenum_pankreas_1.jpg",
+   "title": "File:Gray1098.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray1098.png",
+   "desc": "Duodenum ve pankreas, çevre organlarla ilişkisi"
+  },
+  {
+   "file": "img/anat/duodenum_pankreas_2.jpg",
+   "title": "File:Gray1100.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray1100.png",
+   "desc": "Pankreas kanalı, aksesuar kanal ve ortak safra kanalının duodenuma açılması"
+  }
+ ],
+ "inguinal_kanal": [
+  {
+   "file": "img/anat/inguinal_kanal_1.jpg",
+   "title": "File:Gray1146.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray1146.png",
+   "desc": "Spermatik kord inguinal kanalda: vas deferens, dış iliak ve femoral damarlar"
+  },
+  {
+   "file": "img/anat/inguinal_kanal_2.jpg",
+   "title": "File:Gray395.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray395.png",
+   "desc": "İç oblik kas, kremaster ve inguinal falks"
+  }
+ ],
+ "bobrek": [
+  {
+   "file": "img/anat/bobrek_1.jpg",
+   "title": "File:Kidney section vertical.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Kidney_section_vertical.png",
+   "desc": "Böbreğin dikey kesiti: korteks, medulla, kaliksler, pelvis, üreter ve böbrek üstü bezi"
+  },
+  {
+   "file": "img/anat/bobrek_2.jpg",
+   "title": "File:Gray1121.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray1121.png",
+   "desc": "Karın arka duvarı: böbrekler, böbrek üstü bezi, üreterler, aort ve vena kava"
+  }
+ ],
+ "pelvis_kadin": [
+  {
+   "file": "img/anat/pelvis_kadin_1.jpg",
+   "title": "File:Gray1139.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray1139.png",
+   "desc": "Kadın pelvisi orta hat sagital kesit: uterus, mesane, rektum, rektovajinal ve uterovezikal çukurlar"
+  },
+  {
+   "file": "img/anat/pelvis_kadin_2.jpg",
+   "title": "File:Gray1161.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray1161.png",
+   "desc": "Uterus ve sağ geniş ligaman arkadan: over, tuba uterina"
+  }
+ ],
+ "perine": [
+  {
+   "file": "img/anat/perine_1.jpg",
+   "title": "File:Muscles of the male perineum-Gray406.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Muscles_of_the_male_perineum-Gray406.png",
+   "desc": "Erkek perine kasları: yüzeyel perine kasları, levator ani, anal sfinkter"
+  },
+  {
+   "file": "img/anat/perine_2.jpg",
+   "title": "File:Gray408.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray408.png",
+   "desc": "Kadın perine kasları: bulbokavernöz, transvers perineal kaslar, levator ani, dış anal sfinkter"
+  }
+ ],
+ "anal_kanal": [
+  {
+   "file": "img/anat/anal_kanal_1.jpg",
+   "title": "File:Gray1079.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray1079.png",
+   "desc": "Anal kanal koronal kesiti: iç (I.S.) ve dış (E.S.) sfinkter, levator ani (L.A.)"
+  },
+  {
+   "file": "img/anat/anal_kanal_2.jpg",
+   "title": "File:Gray1080.png",
+   "lic": "Public domain",
+   "by": "Henry Vandyke Carter",
+   "url": "https://commons.wikimedia.org/wiki/File:Gray1080.png",
+   "desc": "Anal kanal ve alt rektum içi: anal kolonlar ve anal valvler"
+  }
+ ]
+}
